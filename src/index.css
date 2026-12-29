@@ -1,0 +1,169 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2328;
+  background: #f2f3f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #d8dce1;
+}
+
+.topbar h1 {
+  font-size: 16px;
+  margin: 0;
+  margin-right: 4px;
+}
+
+.topbar .meta {
+  font-size: 13px;
+  color: #59606a;
+}
+
+.upload {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #1f6feb;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.upload input {
+  display: none;
+}
+
+.pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 16px 60px;
+}
+
+.page {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #d8dce1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  line-height: 0;
+}
+
+.page canvas {
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  line-height: 0;
+}
+
+.active-sentence {
+  position: absolute;
+  background: rgba(56, 182, 255, 0.3);
+  border-radius: 2px;
+  mix-blend-mode: multiply;
+}
+
+.saved-highlight {
+  position: absolute;
+  background: rgba(255, 235, 59, 0.45);
+  border-radius: 2px;
+  mix-blend-mode: multiply;
+}
+
+.mic {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbar button.on {
+  background: #e6f0ff;
+  border-color: #1f6feb;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #c0c5cc;
+}
+
+.topbar button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d0d5db;
+  background: #ffffff;
+  color: #1f2328;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dot.listening {
+  background: #1a7f37;
+}
+
+.topbar button:disabled {
+  color: #a0a6ae;
+  cursor: default;
+}
+
+.speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #394049;
+}
+
+.speed select {
+  padding: 7px 8px;
+  border-radius: 6px;
+  border: 1px solid #d0d5db;
+  background: #ffffff;
+  color: #1f2328;
+  font-size: 14px;
+}
+
+.empty {
+  margin: 64px auto;
+  max-width: 460px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #d8dce1;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #394049;
+}
+
+.error {
+  color: #b42318;
+}
